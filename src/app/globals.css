@@ -75,6 +75,9 @@
   --color-pink: #f3d1d7;
   --color-body: #e5e5e5;
 
+  /* Selected day and borders (lighter blue theme) */
+
+
   /* Background images (use caminhos relativos a /public) */
   --bg-hero: url('/assets/hero/bg.png');
   --bg-hero-2: url('/assets/hero/bg-2.png');
